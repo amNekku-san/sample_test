@@ -1,0 +1,101 @@
+/* #root {
+  max-width: 1920px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+} */
+
+
+/* Root container */
+#root {
+  max-width: 1920px;       /* Optimized for 1920px width */
+  min-height: 100vh;       /* Fill screen height */
+  margin: 0 auto;          /* Center horizontally */
+  padding: 2rem;
+  text-align: center;
+  box-sizing: border-box;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* Vertical centering */
+  align-items: center;     /* Horizontal centering */
+}
+
+/* Logo */
+.logo {
+  max-width: 20vw;         /* Scales with viewport width */
+  height: auto;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+/* Spin animation */
+@keyframes logo-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+/* Card */
+.card {
+  padding: 2em;
+  max-width: 70%;          /* Avoid stretching too wide on 1920px */
+  margin: 1em auto;
+  font-size: clamp(1rem, 1.2vw, 1.2rem); /* Responsive text */
+}
+
+/* Docs text */
+.read-the-docs {
+  color: #888;
+  font-size: clamp(0.9rem, 1vw, 1.1rem); /* Responsive text */
+  word-wrap: break-word;
+  max-width: 60%;
+  margin: auto;
+}
